@@ -1,6 +1,4 @@
-
 # Bakery Order and Custom Cake Booking Platform
-
 
 ## Project Overview
 
@@ -10,7 +8,6 @@ The system provides an online platform where customers can browse bakery product
 
 The project aims to make bakery product browsing, ordering, and custom cake selection more convenient through a user-friendly website.
 
-
 ## Technologies Used
 
 - Java
@@ -18,7 +15,6 @@ The project aims to make bakery product browsing, ordering, and custom cake sele
 - HTML
 - CSS
 - JavaScript
-
 
 ## Project Features
 
@@ -32,6 +28,34 @@ The project aims to make bakery product browsing, ordering, and custom cake sele
 - **Contact Information:** Provides customers with bakery contact details.
 - **Menu Browsing:** Allows customers to explore available bakery products.
 
+## Website Screenshots
+
+### 1. Manage Products Dashboard
+![Manage Products Dashboard](screenshots/Screenshot%202026-06-25%20165927.png)
+
+### 2. Cart Dashboard
+![Cart Dashboard](screenshots/Screenshot%202026-06-25%20170145.png)
+
+### 3. User Login Page
+![User Login Page](screenshots/Screenshot%202026-06-25%20170720.png)
+
+### 4. Create Account (Registration)
+![Create Account Page](screenshots/Screenshot%202026-06-25%20170843.png)
+
+### 5. Additional Website Screenshot
+![Additional Website Screenshot](screenshots/Screenshot%202026-06-25%20171023.png)
+
+### 6. Custom Cake – Select Size
+![Custom Cake Selection](screenshots/Screenshot%202026-06-25%20171129.png)
+
+### 7. Home Page – Browse Menu and Design Custom Cake
+![Home Page Menu](screenshots/Screenshot%202026-06-25%20171213.png)
+
+### 8. Home Page – Product Categories
+![Home Page Categories](screenshots/Screenshot%202026-06-25%20171436.png)
+
+### 9. Home Page – Contact Details and Start Designing
+![Home Page Contact Details](screenshots/Screenshot%202026-06-25%20171722.png)
 
 ## My Learning Experience
 
@@ -39,33 +63,5 @@ Through this project, I gained practical experience in web application developme
 
 ## Academic Information
 
-- Semester: Year 1 Semester 2 (Y1S2)
-- Project Type: University Group Project
-
-
-## Website Screenshots
-
-### 1. Manage Products Dashboard
-![Manage Products Dashboard](Screenshot%202026-06-25%20165927.png)
-
-### 2. Cart Dashboard
-![Cart Dashboard](Screenshot%202026-06-25%20170145.png)
-
-### 3. User Login Page
-![User Login Page](Screenshot%202026-06-25%20170720.png)
-
-### 4. Create Account (Registration)
-![Create Account Page](Screenshot%202026-06-25%20170843.png)
-
-### 5. Custom Cake – Select Size
-![Custom Cake Selection](Screenshot%202026-06-25%20171129.png)
-
-### 6. Home Page – Browse Menu and Design Custom Cake
-![Home Page Menu](Screenshot%202026-06-25%20171213.png)
-
-### 7. Home Page – Product Categories
-![Home Page Categories](Screenshot%202026-06-25%20171436.png)
-
-### 8. Home Page – Contact Details and Start Designing
-![Home Page Contact Details](Screenshot%202026-06-25%20171722.png)
-
+- **Semester:** Year 1 Semester 2 (Y1S2)
+- **Project Type:** University Group Project
