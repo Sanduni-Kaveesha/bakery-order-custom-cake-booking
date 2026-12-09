@@ -42,19 +42,16 @@ The project aims to make bakery product browsing, ordering, and custom cake sele
 ### 4. Create Account (Registration)
 ![Create Account Page](screenshots/Screenshot%202026-06-25%20170843.png)
 
-### 5. Additional Website Screenshot
-![Additional Website Screenshot](screenshots/Screenshot%202026-06-25%20171023.png)
-
-### 6. Custom Cake – Select Size
+### 5. Custom Cake – Select Size
 ![Custom Cake Selection](screenshots/Screenshot%202026-06-25%20171129.png)
 
-### 7. Home Page – Browse Menu and Design Custom Cake
+### 6. Home Page – Browse Menu and Design Custom Cake
 ![Home Page Menu](screenshots/Screenshot%202026-06-25%20171213.png)
 
-### 8. Home Page – Product Categories
+### 7. Home Page – Product Categories
 ![Home Page Categories](screenshots/Screenshot%202026-06-25%20171436.png)
 
-### 9. Home Page – Contact Details and Start Designing
+### 8. Home Page – Contact Details and Start Designing
 ![Home Page Contact Details](screenshots/Screenshot%202026-06-25%20171722.png)
 
 ## My Learning Experience
